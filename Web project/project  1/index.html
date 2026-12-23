@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Introduction</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #1f2937;
+      background: linear-gradient(135deg, #dbeafe, #ede9fe);
+    }
+
+    .card {
+      width: min(900px, calc(100% - 32px));
+      margin: 32px 0;
+      overflow: hidden;
+      border-radius: 20px;
+      background: #ffffff;
+      box-shadow: 0 20px 50px rgba(31, 41, 55, 0.14);
+    }
+
+    .profile {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      align-items: center;
+      gap: 32px;
+      padding: 40px;
+      color: #ffffff;
+      background: #4f46e5;
+    }
+
+    .profile img {
+      width: 220px;
+      height: 220px;
+      border: 5px solid rgba(255, 255, 255, 0.8);
+      border-radius: 50%;
+      object-fit: cover;
+      background: #c7d2fe;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(36px, 7vw, 64px);
+    }
+
+    .intro {
+      max-width: 520px;
+      margin: 0;
+      line-height: 1.7;
+      color: #e0e7ff;
+    }
+
+    .details {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      padding: 36px 40px;
+    }
+
+    section {
+      padding: 24px;
+      border-radius: 14px;
+      background: #f8fafc;
+    }
+
+    h2 {
+      margin: 0 0 16px;
+      color: #4f46e5;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+      line-height: 1.8;
+    }
+
+    .profile-link {
+      display: inline-block;
+      margin: 0 40px 40px;
+      padding: 12px 20px;
+      border-radius: 999px;
+      color: #ffffff;
+      background: #4f46e5;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .profile-link:hover,
+    .profile-link:focus {
+      background: #3730a3;
+    }
+
+    @media (max-width: 700px) {
+      .profile {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .profile img {
+        width: 180px;
+        height: 180px;
+        margin: 0 auto;
+      }
+
+      .details {
+        grid-template-columns: 1fr;
+      }
+
+      .profile-link {
+        margin-left: 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <header class="profile">
+      <img src="WhatsApp Image 2026-12-23 at 10.44.38.jpeg" alt="Portrait of M. Bhagyalaxmi">
+      <div>
+        <h1>M. Bhagyalaxmi</h1>
+        <p class="intro">
+          Hello! I am a curious and motivated learner who enjoys technology,
+          creativity, and building useful projects. I am always ready to learn
+          something new and improve my skills.
+        </p>
+      </div>
+    </header>
+
+    <div class="details">
+      <section>
+        <h2>Education</h2>
+        <ul>
+          <li>Rungta International Skills University</li>
+          <li>B.Tech CSE (Core)</li>
+          <li>Expected Graduation: 2030</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Hobbies</h2>
+        <ul>
+          <li>Drawing</li>
+          <li>Dance</li>
+          <li>Coding</li>
+          <li>Travelling</li>
+        </ul>
+      </section>
+    </div>
+
+    <a class="profile-link" href="https://github.com/mbhagyalaxmi-dot" target="_blank" rel="noopener noreferrer">
+      Visit My GitHub Profile
+    </a>
+    <a class="profile-link" href="www.linkedin.com/in/m-bhagyalaxmi-163122452" target="_blank" rel="noopener noreferrer">
+      Visit My Linkedin Profile
+    </a>
+  </main>
+</body>
+</html>

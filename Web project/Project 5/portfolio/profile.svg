@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 500 600" role="img" aria-labelledby="title">
+  <title id="title">Portrait of M.Bhagyalaxmi</title>
+  <defs>
+    <clipPath id="portrait-frame" clipPathUnits="objectBoundingBox">
+      <rect x="0" y="0" width="1" height="1" rx=".12" ry=".1"/>
+    </clipPath>
+  </defs>
+  <rect width="500" height="600" rx="60" fill="#d8e7f9"/>
+  <image
+    xlink:href="WhatsApp Image 2026-12-23 at 10.44.38.jpeg"
+    href="WhatsApp Image 2026-12-23 at 10.44.38.jpeg"
+    x="0"
+    y="0"
+    width="500"
+    height="600"
+    preserveAspectRatio="xMidYMid slice"/>
+</svg>

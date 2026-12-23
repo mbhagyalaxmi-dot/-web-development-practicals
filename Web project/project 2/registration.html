@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem 1rem;
+      background: #f1f5f9;
+      color: #1e293b;
+      font-family: Arial, sans-serif;
+    }
+
+    main {
+      width: min(100%, 760px);
+      margin: 0 auto;
+    }
+
+    section {
+      margin-bottom: 1.5rem;
+      padding: 2rem;
+      border-radius: 12px;
+      background: #fff;
+      box-shadow: 0 4px 16px rgb(15 23 42 / 8%);
+    }
+
+    h1,
+    h2 {
+      margin-top: 0;
+      color: #0f172a;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .full-width {
+      grid-column: 1 / -1;
+    }
+
+    input,
+    select {
+      width: 100%;
+      padding: 0.7rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font: inherit;
+    }
+
+    input:focus,
+    select:focus {
+      outline: 2px solid #2563eb;
+      outline-offset: 1px;
+    }
+
+    fieldset {
+      margin: 0;
+      padding: 0;
+      border: 0;
+    }
+
+    legend {
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
+
+    .radio-options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .radio-options label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .radio-options input {
+      width: auto;
+    }
+
+    button {
+      padding: 0.75rem 1.25rem;
+      border: 0;
+      border-radius: 6px;
+      background: #2563eb;
+      color: #fff;
+      font: inherit;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #1d4ed8;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    th,
+    td {
+      padding: 0.8rem;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    th {
+      background: #eff6ff;
+    }
+
+    @media (max-width: 560px) {
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section aria-labelledby="registration-heading">
+      <h1 id="registration-heading">Student Registration</h1>
+      <form action="#" method="get">
+        <div class="form-grid">
+          <div class="field">
+            <label for="full-name">Full name</label>
+            <input type="text" id="full-name" name="name" autocomplete="name" required>
+          </div>
+
+          <div class="field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+          </div>
+
+          <div class="field">
+            <label for="dob">Date of birth</label>
+            <input type="date" id="dob" name="dob" required>
+          </div>
+
+          <fieldset class="field full-width">
+            <legend>Gender</legend>
+            <div class="radio-options">
+              <label><input type="radio" name="gender" value="female" required> Female</label>
+              <label><input type="radio" name="gender" value="male"> Male</label>
+              <label><input type="radio" name="gender" value="other"> Other</label>
+              <label><input type="radio" name="gender" value="prefer-not-to-say"> Prefer not to say</label>
+            </div>
+          </fieldset>
+
+          <div class="field full-width">
+            <label for="course">Course</label>
+            <select id="course" name="course" required>
+              <option value="" selected disabled>Select a course</option>
+              <option value="computer-science">Computer Science</option>
+              <option value="business">Business Administration</option>
+              <option value="design">Graphic Design</option>
+              <option value="engineering">Engineering</option>
+            </select>
+          </div>
+
+          <div class="full-width">
+            <button type="submit">Submit registration</button>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <section aria-labelledby="students-heading">
+      <h2 id="students-heading">Registered Students</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Name</th>
+              <th scope="col">ERP NO</th>
+              <th scope="col">Course</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Aarav Sharma</td>
+              <td>RU-26-00001</td>
+              <td>Computer Science</td>
+            </tr>
+            <tr>
+              <td>Diya Patel</td>
+              <td>RU-26-00002</td>
+              <td>Graphic Design</td>
+            </tr>
+            <tr>
+              <td>Rohan Mehta</td>
+              <td>RU-26-00003</td>
+              <td>Engineering</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

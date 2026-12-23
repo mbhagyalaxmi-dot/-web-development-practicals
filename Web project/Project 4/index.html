@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="calculator">
+    <h1>Simple Calculator</h1>
+    <p class="intro">Enter two numbers and choose an operation.</p>
+
+    <form id="calculator-form">
+      <label for="first-number">First number</label>
+      <input id="first-number" name="first-number" type="number" step="any" placeholder="e.g. 12" required>
+
+      <label for="second-number">Second number</label>
+      <input id="second-number" name="second-number" type="number" step="any" placeholder="e.g. 4" required>
+
+      <div class="operations" aria-label="Calculator operations">
+        <button type="button" data-operation="add" aria-label="Add">+</button>
+        <button type="button" data-operation="subtract" aria-label="Subtract">−</button>
+        <button type="button" data-operation="multiply" aria-label="Multiply">×</button>
+        <button type="button" data-operation="divide" aria-label="Divide">÷</button>
+      </div>
+    </form>
+
+    <output id="result" aria-live="polite">Your result will appear here.</output>
+  </main>
+</body>
+</html>
